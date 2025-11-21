@@ -1,0 +1,82 @@
+/* src/App.css */
+.container {
+  max-width: 1000px;
+  margin: 0 auto;
+  padding: 2rem;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  text-align: center;
+}
+
+h1 {
+  color: #4a90e2;
+  margin-bottom: 2rem;
+}
+
+.translator-box {
+  display: flex;
+  gap: 20px;
+  justify-content: center;
+}
+
+@media (max-width: 768px) {
+  .translator-box {
+    flex-direction: column;
+  }
+}
+
+.input-group {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #555;
+  text-align: left;
+}
+
+textarea {
+  width: 100%;
+  height: 200px;
+  padding: 15px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+  resize: none; /* Không cho kéo giãn lung tung */
+  box-shadow: inset 0 1px 3px rgba(0,0,0,0.1);
+}
+
+textarea:focus {
+  outline: none;
+  border-color: #4a90e2;
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+}
+
+.btn-translate {
+  margin-top: 20px;
+  padding: 12px 40px;
+  background-color: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 25px;
+  font-size: 18px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn-translate:hover {
+  background-color: #357abd;
+}
+
+.btn-translate:disabled {
+  background-color: #ccc;
+  cursor: not-allowed;
+}
+
+.loading {
+  margin-top: 10px;
+  color: #888;
+  font-style: italic;
+}
